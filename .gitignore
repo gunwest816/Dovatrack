@@ -1,0 +1,36 @@
+# Generated Windows files
+/build/
+/dist/
+bin/
+obj/
+.vs/
+*.user
+*.exe
+*.dll
+*.pdb
+*.nupkg
+*.zip
+
+# Local saves, app data and exports
+*.ess
+*.skse
+*.sav
+*.lsv
+*.ntwtf*
+*.dat
+*.path
+*.json
+!/src/catalog.json
+*.log
+*.sqlite*
+*.ldb
+*.WebView2/
+WebTest/
+Browser/
+SaveGames/
+Saves/
+report*.txt
+.env*
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ico binary
+*.ps1 text eol=crlf
+Dovatrack.html linguist-generated=true
+vendor/* linguist-vendored=true
